@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Educação Sem Fronteiras</title>
+    
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Fontes do Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Folha de Estilo Customizada -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <!-- NAVBAR PREMIUM -->
+    <header class="navbar navbar-expand-lg py-3 px-4 px-md-5 d-flex justify-content-between align-items-center">
+        <div class="logo">
+            <div class="logo-icon">
+                <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M2 10L12 4L22 10L12 16L2 10Z" stroke="#0066CC" stroke-width="2" stroke-linejoin="round" />
+                    <path d="M6 12V16C6 16 8.5 18 12 18C15.5 18 18 16 18 16V12" stroke="#0066CC" stroke-width="2" stroke-linecap="round" />
+                </svg>
+            </div>
+            <div class="logo-text">
+                educação <span>sem fronteiras</span>
+            </div>
+        </div>
+
+        <nav class="d-none d-lg-flex align-items-center">
+            <a href="index.html">HOME</a>
+            <a href="index.html#cursos">CURSOS</a>
+            <a href="index.html#beneficios">BENEFÍCIOS</a>
+        </nav>
+
+        <div class="actions d-flex align-items-center gap-3">
+            <a href="login.html" class="btn text-primary bg-white fw-bold px-4 py-2 shadow-sm">Entrar</a>
+            <a href="cadastro.html" class="text-white text-decoration-none fw-medium">Cadastrar</a>
+        </div>
+    </header>
+
+    <!-- FORMULÁRIO DE LOGIN -->
+    <section class="container d-flex flex-grow-1 align-items-center justify-content-center py-5">
+        <div class="form-box shadow-lg animate__animated animate__fadeIn">
+            <h2>Bem-vindo de volta!</h2>
+            <p class="descricao text-center mb-4">
+                Entre com seu e-mail e senha para continuar sua jornada de qualificação digital gratuita.
+            </p>
+
+            <!-- Div de Feedback AJAX -->
+            <div id="login-feedback" class="d-none mb-3"></div>
+
+            <form id="login-form">
+                <div class="input-group-custom">
+                    <label for="email-input">E-mail</label>
+                    <input type="email" id="email-input" placeholder="seu-email@gmail.com" required>
+                </div>
+
+                <div class="input-group-custom">
+                    <label for="senha-input">Senha</label>
+                    <input type="password" id="senha-input" placeholder="Digite sua senha cadastrada" required minlength="6">
+                </div>
+
+                <button type="submit" class="submit-btn text-uppercase fw-bold border-0 mt-3 py-3 w-100">
+                    Entrar na Plataforma
+                </button>
+                
+                <p class="text-center mt-4 mb-0 text-white-50 fs-6">
+                    Ainda não tem cadastro? <a href="cadastro.html" class="text-white fw-bold text-decoration-none">Inscreva-se gratuitamente</a>
+                </p>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="px-4 px-md-5 mt-auto">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <h3>Educação Sem Fronteiras</h3>
+                <p>suporte@educacaosemfronteiras.org.br</p>
+                <p>Rio de Janeiro, RJ, Brasil</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navegação</h4>
+                <a href="index.html">Início</a>
+                <a href="cadastro.html">Cadastrar</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5.3 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- jQuery 3.7.1 -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- JavaScript Central da Aplicação -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Área do Aluno - Educação Sem Fronteiras</title>
+
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Fontes do Google -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Folha de Estilo Customizada -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100 bg-light">
+
+    <!-- NAVBAR PREMIUM -->
+    <header
+        class="navbar navbar-expand-lg py-3 px-4 px-md-5 d-flex justify-content-between align-items-center shadow-sm">
+        <div class="logo">
+            <div class="logo-icon">
+                <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M2 10L12 4L22 10L12 16L2 10Z" stroke="#0066CC" stroke-width="2" stroke-linejoin="round" />
+                    <path d="M6 12V16C6 16 8.5 18 12 18C15.5 18 18 16 18 16V12" stroke="#0066CC" stroke-width="2"
+                        stroke-linecap="round" />
+                </svg>
+            </div>
+            <div class="logo-text">
+                educação <span>sem fronteiras</span>
+            </div>
+        </div>
+
+        <nav class="d-none d-lg-flex align-items-center">
+            <a href="index.html">HOME</a>
+            <a href="index.html#cursos">CURSOS</a>
+            <a href="index.html#beneficios">BENEFÍCIOS</a>
+        </nav>
+
+        <div class="actions d-flex align-items-center gap-3">
+            <!-- Conteúdo dinâmico preenchido pelo script.js baseado no login -->
+        </div>
+    </header>
+
+    <!-- ÁREA DE CONTEÚDO PRINCIPAL DO CURSO -->
+    <main class="container my-5 flex-grow-1">
+        <div class="row g-4">
+
+            <!-- COLUNA ESQUERDA: PLAYER E MATERIAIS -->
+            <div class="col-12 col-lg-8">
+
+                <!-- Player de Vídeo Responsivo -->
+                <div class="card shadow-sm border-0 rounded-4 overflow-hidden mb-4">
+                    <div class="ratio ratio-16x9">
+                        <iframe id="main-video-player" src="https://www.youtube-nocookie.com/embed/1d_6J443mZg"
+                            title="Player de Vídeo de Aula"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen class="border-0"></iframe>
+                    </div>
+                    <div class="card-body p-4 bg-white">
+                        <span class="badge bg-primary text-uppercase px-3 py-2 mb-2">Módulo 1</span>
+                        <h2 id="current-lesson-title" class="h3 fw-bold mb-3">Reforço Integrado: Linguagens, Matemática
+                            e Ciências</h2>
+                        <p class="text-muted">
+                            Seja muito bem-vindo ao módulo de reforço escolar! Assista a videoaula até o fim. O seu
+                            progresso será monitorado de forma resiliente e salvo em tempo real. Se você desconectar, o
+                            progresso continuará sendo armazenado localmente para posterior sincronização.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Painel de Download de Materiais Offline -->
+                <div class="card shadow-sm border-0 rounded-4 p-4 mb-4 bg-white">
+                    <h3 class="h5 fw-bold mb-3 d-flex align-items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+                            class="text-primary bi bi-download" viewBox="0 0 16 16">
+                            <path
+                                d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z" />
+                            <path
+                                d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z" />
+                        </svg>
+                        Materiais Didáticos Para Download (Estudo Offline)
+                    </h3>
+                    <p class="text-muted fs-6">
+                        Baixe os PDFs de estudo para continuar revisando seus conhecimentos mesmo sem acesso à internet.
+                    </p>
+                    <div id="download-materials" class="d-flex flex-wrap gap-2 mt-2">
+                        <a href="#" class="btn btn-outline-primary btn-sm rounded-pill px-3 py-2"
+                            onclick="alert('Apostila de Língua Portuguesa e Redação salva!')">
+                            PDF: Apostila de Língua Portuguesa e Redação (2.4 MB)
+                        </a>
+                        <a href="#" class="btn btn-outline-primary btn-sm rounded-pill px-3 py-2"
+                            onclick="alert('Resumos de Matemática e Ciências Biológicas salvos!')">
+                            PDF: Resumos de Matemática e Ciências Biológicas (1.8 MB)
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Painel de Certificado (inicialmente escondido) -->
+                <div id="certificado-btn-box"
+                    class="cert-download-panel d-none flex-column align-items-center text-center p-5 mb-4 shadow animate__animated animate__fadeInUp">
+                    <h3 class="fw-bold mb-2">🎉 Parabéns! Curso Concluído!</h3>
+                    <p class="mb-4">Sua nota do Quiz atestou aproveitamento superior ao limite de 70% estabelecido. Seu
+                        certificado de conclusão está liberado para visualização e impressão!</p>
+                    <button id="gerar-certificado-btn"
+                        class="btn btn-light text-success fw-bold px-5 py-3 rounded-pill shadow-sm fs-5">
+                        Visualizar Meu Certificado
+                    </button>
+                </div>
+
+                <!-- COMPONENTE DO QUIZ DE APROVEITAMENTO (MÍNIMO 70%) -->
+                <div class="card shadow-sm border-0 rounded-4 p-4 p-md-5 bg-white mb-4">
+                    <div class="border-bottom pb-3 mb-4">
+                        <h3 class="h4 fw-bold" id="quiz-header-title">Avaliação de Aproveitamento</h3>
+                        <p class="text-muted" id="quiz-header-description">
+                            Selecione uma aula na barra lateral para carregar o respectivo quiz. Você precisa de <b>no
+                                mínimo 70% de aproveitamento</b> para obter aprovação neste módulo.
+                        </p>
+                    </div>
+
+                    <!-- Div de Feedback de Nota do Quiz -->
+                    <div id="quiz-feedback" class="d-none mb-4"></div>
+
+                    <form id="quiz-form" class="d-none">
+                        <!-- As questões serão injetadas dinamicamente aqui pelo JS -->
+                        <div id="quiz-questions-container"></div>
+
+                        <button type="submit"
+                            class="btn btn-primary fw-bold px-5 py-3 rounded-pill shadow mt-3 w-100 w-md-auto">
+                            Enviar Minhas Respostas
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+
+            <!-- COLUNA DIREITA: PROGRESSO E NAVEGAÇÃO DE AULAS -->
+            <div class="col-12 col-lg-4">
+
+                <!-- Barra de Progresso Cumulativo -->
+                <div class="card shadow-sm border-0 rounded-4 p-4 bg-white mb-4">
+                    <h3 class="h5 fw-bold mb-3">Seu Progresso de Estudos</h3>
+                    <div class="progress mb-2 rounded-pill" style="height: 24px;">
+                        <div id="course-progress-bar"
+                            class="progress-bar progress-bar-striped progress-bar-animated bg-success fw-bold text-white text-center"
+                            role="progressbar" style="width: 0%;" aria-valuenow="0" aria-valuemin="0"
+                            aria-valuemax="100">0%</div>
+                    </div>
+                    <small class="text-muted">Assista as videoaulas para preencher a barra e liberar a conclusão dos
+                        módulos.</small>
+                </div>
+
+                <!-- Lista Dinâmica de Videoaulas -->
+                <div class="card shadow-sm border-0 rounded-4 p-4 bg-white">
+                    <h3 class="h5 fw-bold mb-4">Videoaulas de Reforço</h3>
+
+                    <div class="list-group list-group-flush">
+
+                        <a href="#" class="aula-link active aula-card-item" data-aula-id="aula_1"
+                            data-video-src="https://www.youtube-nocookie.com/embed/1d_6J443mZg">
+                            <div>
+                                <span class="d-block text-muted small fw-semibold">AULA 1</span>
+                                <span class="aula-titulo fw-bold">Interpretação e Compreensão de Texto</span>
+                            </div>
+                            <span class="progress-check">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="text-muted bi bi-circle" viewBox="0 0 16 16">
+                                    <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z" />
+                                </svg>
+                            </span>
+                        </a>
+
+                        <a href="#" class="aula-link aula-card-item" data-aula-id="aula_2"
+                            data-video-src="https://www.youtube-nocookie.com/embed/R9U0X8ZgB-c">
+                            <div>
+                                <span class="d-block text-muted small fw-semibold">AULA 2</span>
+                                <span class="aula-titulo fw-bold">Matemática Básica: Frações e Porcentagem</span>
+                            </div>
+                            <span class="progress-check">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="text-muted bi bi-circle" viewBox="0 0 16 16">
+                                    <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z" />
+                                </svg>
+                            </span>
+                        </a>
+
+                        <a href="#" class="aula-link aula-card-item" data-aula-id="aula_3"
+                            data-video-src="https://www.youtube-nocookie.com/embed/G_H9m4qS708">
+                            <div>
+                                <span class="d-block text-muted small fw-semibold">AULA 3</span>
+                                <span class="aula-titulo fw-bold">Produção Textual: Estrutura da Redação</span>
+                            </div>
+                            <span class="progress-check">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="text-muted bi bi-circle" viewBox="0 0 16 16">
+                                    <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z" />
+                                </svg>
+                            </span>
+                        </a>
+
+                        <a href="#" class="aula-link aula-card-item" data-aula-id="aula_4"
+                            data-video-src="https://www.youtube-nocookie.com/embed/l4gWqgB-W40">
+                            <div>
+                                <span class="d-block text-muted small fw-semibold">AULA 4</span>
+                                <span class="aula-titulo fw-bold">Ciências Biológicas: Células e Ecossistemas</span>
+                            </div>
+                            <span class="progress-check">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="text-muted bi bi-circle" viewBox="0 0 16 16">
+                                    <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z" />
+                                </svg>
+                            </span>
+                        </a>
+
+                        <a href="#" class="aula-link aula-card-item" data-aula-id="aula_5"
+                            data-video-src="https://www.youtube-nocookie.com/embed/YECp6j2GJMU">
+                            <div>
+                                <span class="d-block text-muted small fw-semibold">AULA 5</span>
+                                <span class="aula-titulo fw-bold">Equações do 1º Grau e Lógica Científica</span>
+                            </div>
+                            <span class="progress-check">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="text-muted bi bi-circle" viewBox="0 0 16 16">
+                                    <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z" />
+                                </svg>
+                            </span>
+                        </a>
+
+                        <a href="#" class="aula-link aula-card-item" data-aula-id="aula_6"
+                            data-video-src="https://www.youtube-nocookie.com/embed/dxCGjjbCclk">
+                            <div>
+                                <span class="d-block text-muted small fw-semibold">AULA 6</span>
+                                <span class="aula-titulo fw-bold">Geometria e Formas na Natureza</span>
+                            </div>
+                            <span class="progress-check">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="text-muted bi bi-circle" viewBox="0 0 16 16">
+                                    <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z" />
+                                </svg>
+                            </span>
+                        </a>
+
+                        <a href="#" class="aula-link aula-card-item" data-aula-id="aula_7"
+                            data-video-src="https://www.youtube-nocookie.com/embed/gGLgtpHzFHM">
+                            <div>
+                                <span class="d-block text-muted small fw-semibold">AULA 7</span>
+                                <span class="aula-titulo fw-bold">Química Básica: Átomos e Reações</span>
+                            </div>
+                            <span class="progress-check">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="text-muted bi bi-circle" viewBox="0 0 16 16">
+                                    <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z" />
+                                </svg>
+                            </span>
+                        </a>
+
+                        <a href="#" class="aula-link aula-card-item" data-aula-id="aula_8"
+                            data-video-src="https://www.youtube-nocookie.com/embed/SJ_QLqs6UKg">
+                            <div>
+                                <span class="d-block text-muted small fw-semibold">AULA 8</span>
+                                <span class="aula-titulo fw-bold">Física do Cotidiano: Força e Movimento</span>
+                            </div>
+                            <span class="progress-check">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="text-muted bi bi-circle" viewBox="0 0 16 16">
+                                    <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z" />
+                                </svg>
+                            </span>
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="px-4 px-md-5 mt-auto">
+        <div class="footer-content text-muted fs-6">
+            <div class="footer-logo">
+                <h3>Educação Sem Fronteiras</h3>
+                <p>suporte@educacaosemfronteiras.org.br</p>
+                <p>Rio de Janeiro, RJ, Brasil</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navegação</h4>
+                <a href="index.html">Início</a>
+                <a href="index.html#cursos">Cursos</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5.3 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- jQuery 3.7.1 -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- JavaScript Central da Aplicação -->
+    <script src="script.js"></script>
+</body>
+
+</html>

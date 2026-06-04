@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel do Professor - Educação Sem Fronteiras</title>
+    
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Fontes do Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Folha de Estilo Customizada -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="d-flex flex-column min-vh-100 bg-light">
+
+    <!-- NAVBAR PREMIUM -->
+    <header class="navbar navbar-expand-lg py-3 px-4 px-md-5 d-flex justify-content-between align-items-center shadow-sm">
+        <div class="logo">
+            <div class="logo-icon">
+                <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M2 10L12 4L22 10L12 16L2 10Z" stroke="#0066CC" stroke-width="2" stroke-linejoin="round" />
+                    <path d="M6 12V16C6 16 8.5 18 12 18C15.5 18 18 16 18 16V12" stroke="#0066CC" stroke-width="2" stroke-linecap="round" />
+                </svg>
+            </div>
+            <div class="logo-text">
+                educação <span>sem fronteiras</span>
+            </div>
+        </div>
+
+        <nav class="d-none d-lg-flex align-items-center">
+            <a href="index.html">HOME</a>
+            <a href="index.html#cursos">CURSOS</a>
+            <a href="index.html#beneficios">BENEFÍCIOS</a>
+        </nav>
+
+        <div class="actions d-flex align-items-center gap-3">
+            <!-- Conteúdo dinâmico preenchido pelo script.js baseado no login -->
+        </div>
+    </header>
+
+    <!-- PAINEL ADMINISTRATIVO -->
+    <main class="container my-5 flex-grow-1">
+
+        <!-- Cabeçalho do Painel -->
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center mb-4 gap-3">
+            <div>
+                <h1 class="h2 fw-bold mb-1">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="text-primary me-2 bi bi-speedometer2" viewBox="0 0 16 16">
+                        <path d="M8 4a.5.5 0 0 1 .5.5V6a.5.5 0 0 1-1 0V4.5A.5.5 0 0 1 8 4zM3.732 5.732a.5.5 0 0 1 .707 0l.915.914a.5.5 0 1 1-.708.708l-.914-.915a.5.5 0 0 1 0-.707zM2 10a.5.5 0 0 1 .5-.5h1.586a.5.5 0 0 1 0 1H2.5A.5.5 0 0 1 2 10zm9.5 0a.5.5 0 0 1 .5-.5h1.5a.5.5 0 0 1 0 1H12a.5.5 0 0 1-.5-.5zm.754-4.246a.389.389 0 0 0-.527-.02L7.547 9.31a.91.91 0 1 0 1.302 1.258l3.434-4.297a.389.389 0 0 0-.029-.518z"/>
+                        <path fill-rule="evenodd" d="M0 10a8 8 0 1 1 15.547 2.661c-.442 1.253-1.845 1.602-2.932 1.25C11.309 13.488 9.475 13 8 13c-1.474 0-3.31.488-4.615.911-1.087.352-2.49.003-2.932-1.25A7.988 7.988 0 0 1 0 10zm8-7a7 7 0 0 0-6.603 9.329c.203.575.923.876 1.68.63C4.397 12.533 6.358 12 8 12s3.604.532 4.923.96c.757.245 1.477-.056 1.68-.631A7 7 0 0 0 8 3z"/>
+                    </svg>
+                    Painel do Professor
+                </h1>
+                <p class="text-muted mb-0">Gerencie alunos, acompanhe desempenho e administre conteúdos da plataforma.</p>
+            </div>
+            <a href="curso.html" class="btn btn-outline-primary rounded-pill px-4">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="me-1 bi bi-play-circle" viewBox="0 0 16 16">
+                    <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z"/>
+                    <path d="M6.271 5.055a.5.5 0 0 1 .52.038l3.5 2.5a.5.5 0 0 1 0 .814l-3.5 2.5A.5.5 0 0 1 6 10.5v-5a.5.5 0 0 1 .271-.445z"/>
+                </svg>
+                Ver Aulas
+            </a>
+        </div>
+
+        <!-- CARDS DE ESTATÍSTICAS -->
+        <div class="row g-4 mb-5">
+            <div class="col-6 col-lg-3">
+                <div class="admin-stat-card shadow-sm rounded-4 p-4 bg-white text-center">
+                    <div class="stat-icon bg-primary bg-opacity-10 text-primary rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center" style="width:52px;height:52px;">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 16 16">
+                            <path d="M15 14s1 0 1-1-1-4-5-4-5 3-5 4 1 1 1 1h8Zm-7.978-1A.261.261 0 0 1 7 12.996c.001-.264.167-1.03.76-1.72C8.312 10.629 9.282 10 11 10c1.717 0 2.687.63 3.24 1.276.593.69.758 1.457.76 1.72l-.008.002a.274.274 0 0 1-.014.002H7.022ZM11 7a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm3-2a3 3 0 1 1-6 0 3 3 0 0 1 6 0ZM6.936 9.28a5.88 5.88 0 0 0-1.23-.247A7.35 7.35 0 0 0 5 9c-4 0-5 3-5 4 0 .667.333 1 1 1h4.216A2.238 2.238 0 0 1 5 13c0-.779.357-1.85 1.165-2.72.174-.188.36-.368.556-.538l.215-.232ZM4.5 8a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z"/>
+                        </svg>
+                    </div>
+                    <h3 id="stat-total-alunos" class="h2 fw-bold mb-1">0</h3>
+                    <p class="text-muted small mb-0">Alunos Cadastrados</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <div class="admin-stat-card shadow-sm rounded-4 p-4 bg-white text-center">
+                    <div class="stat-icon bg-warning bg-opacity-10 text-warning rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center" style="width:52px;height:52px;">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 16 16">
+                            <path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0Zm4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4Zm-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10c-2.29 0-3.516.68-4.168 1.332-.678.678-.83 1.418-.832 1.664h10Z"/>
+                        </svg>
+                    </div>
+                    <h3 id="stat-total-professores" class="h2 fw-bold mb-1">0</h3>
+                    <p class="text-muted small mb-0">Professores</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <div class="admin-stat-card shadow-sm rounded-4 p-4 bg-white text-center">
+                    <div class="stat-icon bg-success bg-opacity-10 text-success rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center" style="width:52px;height:52px;">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 16 16">
+                            <path d="M2 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V2zm2-1a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H4z"/>
+                            <path d="M9.5 4a.5.5 0 0 1 .5.5v5.21l1.146-1.147a.5.5 0 0 1 .708.708l-2 2a.5.5 0 0 1-.708 0l-2-2a.5.5 0 1 1 .708-.708L9 9.71V4.5a.5.5 0 0 1 .5-.5z"/>
+                        </svg>
+                    </div>
+                    <h3 id="stat-quiz-realizados" class="h2 fw-bold mb-1">0</h3>
+                    <p class="text-muted small mb-0">Quizzes Realizados</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <div class="admin-stat-card shadow-sm rounded-4 p-4 bg-white text-center">
+                    <div class="stat-icon bg-info bg-opacity-10 text-info rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center" style="width:52px;height:52px;">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 16 16">
+                            <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16Zm.93-9.412-1 4.705c-.07.34.029.533.304.533.194 0 .487-.07.686-.246l-.088.416c-.287.346-.92.598-1.465.598-.703 0-1.002-.422-.808-1.319l.738-3.468c.064-.293.006-.399-.287-.399l-.451.003.082-.381 1.974-.271.601.042Z"/>
+                            <path d="M8 5.5a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"/>
+                        </svg>
+                    </div>
+                    <h3 id="stat-media-notas" class="h2 fw-bold mb-1">0%</h3>
+                    <p class="text-muted small mb-0">Média de Notas</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- TABELA DE ALUNOS -->
+        <div class="card shadow-sm border-0 rounded-4 mb-5">
+            <div class="card-header bg-white border-bottom-0 p-4 pb-0">
+                <h2 class="h4 fw-bold mb-1">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" class="text-primary me-2 bi bi-mortarboard" viewBox="0 0 16 16">
+                        <path d="M8.211 2.047a.5.5 0 0 0-.422 0l-7.5 3.5a.5.5 0 0 0 .025.917l7.5 3a.5.5 0 0 0 .372 0L14 7.14V13a1 1 0 0 0-1 1v2h3v-2a1 1 0 0 0-1-1V6.739l.686-.275a.5.5 0 0 0 .025-.917l-7.5-3.5ZM8 8.46 1.758 5.965 8 3.052l6.242 2.913L8 8.46Z"/>
+                        <path d="M4.176 9.032a.5.5 0 0 0-.656.327l-.5 1.7a.5.5 0 0 0 .294.605l4.5 1.8a.5.5 0 0 0 .372 0l4.5-1.8a.5.5 0 0 0 .294-.605l-.5-1.7a.5.5 0 0 0-.656-.327L8 10.466 4.176 9.032Z"/>
+                    </svg>
+                    Alunos Matriculados
+                </h2>
+                <p class="text-muted mb-0">Lista completa de alunos cadastrados na plataforma com status de desempenho.</p>
+            </div>
+            <div class="card-body p-4">
+                <div class="table-responsive">
+                    <table class="table table-hover align-middle mb-0" id="tabela-alunos">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Nome</th>
+                                <th>E-mail</th>
+                                <th>Data de Cadastro</th>
+                                <th>Progresso por Disciplina</th>
+                                <th>Status Geral</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Preenchido dinamicamente pelo script.js -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- TABELA DE RESULTADOS DO QUIZ -->
+        <div class="card shadow-sm border-0 rounded-4 mb-5">
+            <div class="card-header bg-white border-bottom-0 p-4 pb-0">
+                <h2 class="h4 fw-bold mb-1">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" class="text-success me-2 bi bi-clipboard-data" viewBox="0 0 16 16">
+                        <path d="M4 11a1 1 0 1 1 2 0v1a1 1 0 1 1-2 0v-1zm6-4a1 1 0 1 1 2 0v5a1 1 0 1 1-2 0V7zm-5 7a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5z"/>
+                        <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1v-1z"/>
+                        <path d="M9.5 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3z"/>
+                    </svg>
+                    Resultados das Avaliações
+                </h2>
+                <p class="text-muted mb-0">Histórico completo de quizzes realizados pelos alunos com notas e status de aprovação.</p>
+            </div>
+            <div class="card-body p-4">
+                <div class="table-responsive">
+                    <table class="table table-hover align-middle mb-0" id="tabela-quiz-results">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Aluno</th>
+                                <th>Disciplina/Aula</th>
+                                <th>Acertos</th>
+                                <th>Nota</th>
+                                <th>Status</th>
+                                <th>Data/Hora</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Preenchido dinamicamente pelo script.js -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- MÓDULOS DE CONTEÚDO -->
+        <div class="card shadow-sm border-0 rounded-4 mb-5">
+            <div class="card-header bg-white border-bottom-0 p-4 pb-0">
+                <h2 class="h4 fw-bold mb-1">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" class="text-warning me-2 bi bi-collection-play" viewBox="0 0 16 16">
+                        <path d="M2 3a.5.5 0 0 0 .5.5h11a.5.5 0 0 0 0-1h-11A.5.5 0 0 0 2 3zm2-2a.5.5 0 0 0 .5.5h7a.5.5 0 0 0 0-1h-7A.5.5 0 0 0 4 1zm2.765 5.576A.5.5 0 0 0 6 7v5a.5.5 0 0 0 .765.424l4-2.5a.5.5 0 0 0 0-.848l-4-2.5z"/>
+                        <path d="M1.5 14.5A1.5 1.5 0 0 1 0 13V6a1.5 1.5 0 0 1 1.5-1.5h13A1.5 1.5 0 0 1 16 6v7a1.5 1.5 0 0 1-1.5 1.5h-13zm13-1a.5.5 0 0 0 .5-.5V6a.5.5 0 0 0-.5-.5h-13A.5.5 0 0 0 1 6v7a.5.5 0 0 0 .5.5h13z"/>
+                    </svg>
+                    Conteúdos dos Módulos
+                </h2>
+                <p class="text-muted mb-0">Visão geral das videoaulas disponíveis para os alunos.</p>
+            </div>
+            <div class="card-body p-4">
+                <div class="row g-3">
+                    <div class="col-12 col-md-6">
+                        <div class="admin-content-card p-3 rounded-3 border d-flex align-items-center gap-3">
+                            <div class="admin-content-number bg-primary text-white rounded-circle d-flex align-items-center justify-content-center fw-bold" style="width:42px;height:42px;min-width:42px;">1</div>
+                            <div>
+                                <h5 class="fw-bold mb-1 fs-6">Interpretação e Compreensão de Texto</h5>
+                                <span class="badge bg-primary bg-opacity-10 text-primary">Língua Portuguesa</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <div class="admin-content-card p-3 rounded-3 border d-flex align-items-center gap-3">
+                            <div class="admin-content-number bg-success text-white rounded-circle d-flex align-items-center justify-content-center fw-bold" style="width:42px;height:42px;min-width:42px;">2</div>
+                            <div>
+                                <h5 class="fw-bold mb-1 fs-6">Matemática Básica: Frações e Porcentagem</h5>
+                                <span class="badge bg-success bg-opacity-10 text-success">Matemática</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <div class="admin-content-card p-3 rounded-3 border d-flex align-items-center gap-3">
+                            <div class="admin-content-number bg-warning text-dark rounded-circle d-flex align-items-center justify-content-center fw-bold" style="width:42px;height:42px;min-width:42px;">3</div>
+                            <div>
+                                <h5 class="fw-bold mb-1 fs-6">Produção Textual: Estrutura da Redação</h5>
+                                <span class="badge bg-warning bg-opacity-10 text-warning">Produção Textual</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <div class="admin-content-card p-3 rounded-3 border d-flex align-items-center gap-3">
+                            <div class="admin-content-number bg-info text-white rounded-circle d-flex align-items-center justify-content-center fw-bold" style="width:42px;height:42px;min-width:42px;">4</div>
+                            <div>
+                                <h5 class="fw-bold mb-1 fs-6">Ciências Biológicas: Células e Ecossistemas</h5>
+                                <span class="badge bg-info bg-opacity-10 text-info">Ciências Biológicas</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- MÓDULOS EXCLUSIVOS DE EXATAS -->
+                    <div class="col-12"><hr class="my-2 opacity-25"><p class="text-muted small fw-semibold text-uppercase mb-0 mt-1">Curso de Ciências Exatas</p></div>
+                    <div class="col-12 col-md-6">
+                        <div class="admin-content-card p-3 rounded-3 border d-flex align-items-center gap-3">
+                            <div class="admin-content-number bg-danger text-white rounded-circle d-flex align-items-center justify-content-center fw-bold" style="width:42px;height:42px;min-width:42px;">5</div>
+                            <div>
+                                <h5 class="fw-bold mb-1 fs-6">Equações do 1º Grau e Lógica Científica</h5>
+                                <span class="badge bg-danger bg-opacity-10 text-danger">Matemática e Lógica</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <div class="admin-content-card p-3 rounded-3 border d-flex align-items-center gap-3">
+                            <div class="admin-content-number bg-secondary text-white rounded-circle d-flex align-items-center justify-content-center fw-bold" style="width:42px;height:42px;min-width:42px;">6</div>
+                            <div>
+                                <h5 class="fw-bold mb-1 fs-6">Geometria Espacial e Formas na Natureza</h5>
+                                <span class="badge bg-secondary bg-opacity-10 text-secondary">Geometria e Ciências</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <div class="admin-content-card p-3 rounded-3 border d-flex align-items-center gap-3">
+                            <div class="admin-content-number text-white rounded-circle d-flex align-items-center justify-content-center fw-bold" style="width:42px;height:42px;min-width:42px;background:#8b5cf6;">7</div>
+                            <div>
+                                <h5 class="fw-bold mb-1 fs-6">Química Básica: Átomos, Elementos e Reações</h5>
+                                <span class="badge" style="background:rgba(139,92,246,0.1);color:#8b5cf6;">Química e Ciências</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <div class="admin-content-card p-3 rounded-3 border d-flex align-items-center gap-3">
+                            <div class="admin-content-number text-white rounded-circle d-flex align-items-center justify-content-center fw-bold" style="width:42px;height:42px;min-width:42px;background:#f97316;">8</div>
+                            <div>
+                                <h5 class="fw-bold mb-1 fs-6">Física do Cotidiano: Força, Movimento e Energia</h5>
+                                <span class="badge" style="background:rgba(249,115,22,0.1);color:#f97316;">Física e Ciências</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="px-4 px-md-5 mt-auto">
+        <div class="footer-content text-muted fs-6">
+            <div class="footer-logo">
+                <h3>Educação Sem Fronteiras</h3>
+                <p>suporte@educacaosemfronteiras.org.br</p>
+                <p>Rio de Janeiro, RJ, Brasil</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navegação</h4>
+                <a href="index.html">Início</a>
+                <a href="index.html#cursos">Cursos</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5.3 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- jQuery 3.7.1 -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- JavaScript Central da Aplicação -->
+    <script src="script.js"></script>
+</body>
+</html>

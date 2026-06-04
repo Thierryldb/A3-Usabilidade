@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Educação Sem Fronteiras - Aprendizado Sem Limites</title>
+    
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Fontes do Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Folha de Estilo Customizada -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR PREMIUM -->
+    <header class="navbar navbar-expand-lg py-3 px-4 px-md-5 d-flex justify-content-between align-items-center">
+        <div class="logo">
+            <div class="logo-icon">
+                <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M2 10L12 4L22 10L12 16L2 10Z" stroke="#0066CC" stroke-width="2" stroke-linejoin="round" />
+                    <path d="M6 12V16C6 16 8.5 18 12 18C15.5 18 18 16 18 16V12" stroke="#0066CC" stroke-width="2" stroke-linecap="round" />
+                </svg>
+            </div>
+            <div class="logo-text">
+                educação <span>sem fronteiras</span>
+            </div>
+        </div>
+
+        <nav class="d-none d-lg-flex align-items-center">
+            <a href="#">HOME</a>
+            <a href="#cursos">CURSOS</a>
+            <a href="#beneficios">BENEFÍCIOS</a>
+        </nav>
+
+        <div class="actions d-flex align-items-center gap-3">
+            <a href="login.html" class="text-white text-decoration-none fw-medium">Entrar</a>
+            <a href="cadastro.html" class="btn text-primary bg-white fw-bold px-4 py-2 shadow-sm">Cadastrar</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero px-4 px-md-5">
+        <div class="hero-text">
+            <h1 class="animate__animated animate__fadeInLeft">
+                Aprenda Online <br>
+                no seu próprio <br>
+                ritmo
+            </h1>
+            <p class="lead text-white-50">
+                Explore conteúdos premium de reforço escolar em Matemática, Língua Portuguesa, Produção Textual e Ciências Biológicas, de forma 100% gratuita.
+            </p>
+            <button class="cta fw-bold border-0 text-uppercase tracking-wider mt-2" onclick="explorar()">
+                Explorar cursos →
+            </button>
+        </div>
+
+        <div class="hero-img d-none d-lg-block animate__animated animate__zoomIn">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=800" alt="Estudantes felizes aprendendo online">
+        </div>
+    </section>
+
+    <!-- BENEFÍCIOS SECTION -->
+    <section class="benefits px-4 px-md-5" id="beneficios">
+        <h2>Benefícios Únicos</h2>
+        <div class="line"></div>
+
+        <div class="grid">
+            <div class="card p-4">
+                <span>01</span>
+                <h3>Inclusão Social Real</h3>
+                <p>Nossa plataforma valida o NIS dos alunos junto ao CadÚnico, garantindo acesso prioritário para quem mais necessita de qualificação de qualidade.</p>
+            </div>
+
+            <div class="card p-4">
+                <span>02</span>
+                <h3>Aumento de Empregabilidade</h3>
+                <p>Com certificações profissionais robustas reconhecidas, preparamos os participantes para ingressar diretamente no mercado de trabalho tecnológico.</p>
+            </div>
+
+            <div class="card p-4">
+                <span>03</span>
+                <h3>Desenvolvimento Autônomo</h3>
+                <p>Aulas modulares estruturadas para o autoaprendizado fluido, permitindo que você estude nas suas horas vagas, de onde preferir.</p>
+            </div>
+
+            <div class="card p-4">
+                <span>04</span>
+                <h3>Estudo 100% Offline</h3>
+                <p>Nosso aplicativo web armazena suas videoaulas e materiais no cache local para você continuar estudando mesmo sem internet e sincronizar depois.</p>
+            </div>
+
+            <div class="card p-4">
+                <span>05</span>
+                <h3>Garantia de Aproveitamento</h3>
+                <p>O sistema de Quiz inteligente atesta que você reteve no mínimo 70% do conhecimento antes de liberar seu diploma e avançar.</p>
+            </div>
+
+            <div class="card p-4">
+                <span>06</span>
+                <h3>Transformação Comunitária</h3>
+                <p>Comunidades inteiras prosperam quando os jovens e adultos ganham proficiência em ferramentas tecnológicas modernas.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CURSOS SECTION -->
+    <section class="courses px-4 px-md-5" id="cursos">
+        <div class="top d-flex flex-column flex-md-row justify-content-between align-items-md-center mb-5 gap-3">
+            <div>
+                <h2>Nossos Módulos de Reforço</h2>
+                <p class="text-white-50">
+                    Aulas e materiais projetados estrategicamente por professores especialistas em educação básica e inclusiva.
+                </p>
+            </div>
+            <button class="btn-all bg-transparent text-white border border-light-subtle rounded-pill px-4 py-2">Ver Todos</button>
+        </div>
+
+        <div class="grid">
+            <div class="course">
+                <div class="img-box">
+                    <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&q=80&w=800" alt="Língua Portuguesa e Produção Textual">
+                    <span class="tag">LINGUAGENS</span>
+                    <span class="hours">12 HORAS</span>
+                </div>
+                <div class="content">
+                    <h3>Língua Portuguesa e Produção Textual</h3>
+                    <p>Melhore sua interpretação de texto, gramática, vocabulário e aprenda as melhores técnicas de redação e produção textual para o ensino básico.</p>
+                    <a href="curso.html?curso=linguagens" class="btn btn-access d-block text-center text-decoration-none">Acessar Conteúdo</a>
+                </div>
+            </div>
+
+            <div class="course">
+                <div class="img-box">
+                    <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&q=80&w=800" alt="Matemática e Ciências">
+                    <span class="tag">CIÊNCIAS EXATAS</span>
+                    <span class="hours">15 HORAS</span>
+                </div>
+                <div class="content">
+                    <h3>Matemática, Geometria, Química e Física</h3>
+                    <p>Domine os fundamentos de equações, geometria na natureza, química básica e física do cotidiano com aulas interdisciplinares de exatas e ciências.</p>
+                    <a href="curso.html?curso=exatas" class="btn btn-access d-block text-center text-decoration-none">Acessar Conteúdo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="px-4 px-md-5">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <h3>Educação Sem Fronteiras</h3>
+                <p>suporte@educacaosemfronteiras.org.br</p>
+                <p>+55 21 98123-2309</p>
+                <p>Rio de Janeiro, RJ, Brasil</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Navegação</h4>
+                <a href="#">Início</a>
+                <a href="#beneficios">Benefícios</a>
+                <a href="#cursos">Cursos</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Sobre Nós</h4>
+                <a href="#">Nossa Visão</a>
+                <a href="#">Nossas Conquistas</a>
+                <a href="#">Nossas Metas Sociais</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Redes Sociais</h4>
+                <div class="social">
+                    <a href="#" class="text-decoration-none">In</a>
+                    <a href="#" class="text-decoration-none">Fb</a>
+                    <a href="#" class="text-decoration-none">Ld</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5.3 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- jQuery 3.7.1 -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- JavaScript Central da Aplicação -->
+    <script src="script.js"></script>
+</body>
+</html>
